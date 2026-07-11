@@ -154,7 +154,7 @@ section{padding:40px 0}
 .loc svg{width:13px;height:13px;flex-shrink:0}
 
 /* ===== hotels ===== */
-.hotels{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hotels{display:grid;grid-template-columns:1fr;gap:24px}
 .hotel{
   border:1px solid var(--line);background:var(--panel);
   box-shadow:0 12px 32px -22px rgba(15,118,110,.25);
@@ -198,7 +198,7 @@ section{padding:40px 0}
   font-weight:700;line-height:1.5;margin-bottom:4px;
 }
 .opt .en{direction:ltr;text-align:left;color:var(--cream-dim);font-weight:300;font-size:.98rem;letter-spacing:.04em}
-.opt p.desc{color:var(--cream-dim);font-weight:300;font-size:.98rem;margin-top:10px}
+p.desc{color:var(--cream-dim);font-weight:300;font-size:.98rem;margin-top:10px}
 .dist{
   margin-top:16px;border-top:1px dashed rgba(13,148,136,.22);padding-top:14px;
   display:grid;gap:8px;
@@ -330,20 +330,11 @@ footer .diamond{width:6px;height:6px;background:var(--gold);transform:rotate(45d
     <div class="hotels">
       <div class="hotel reveal">
         <span class="icon">🏨</span>
-        <div class="group">مجموعة د. فارس</div>
+        <div class="group">مجموعة د. فارس · مجموعة د. عدي</div>
         <h3>هيلتون لندن متروبول</h3>
-        <div class="en">Hilton London Metropole</div>
+        <div class="en">Hilton London Metropole · 225 Edgware Road</div>
+        <p class="desc">المجموعتان في نفس الفندق.</p>
         <a class="loc" href="https://maps.google.com/?q=Hilton+London+Metropole,+225+Edgware+Road,+London" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          الموقع على الخريطة
-        </a>
-      </div>
-      <div class="hotel reveal">
-        <span class="icon">🏨</span>
-        <div class="group">مجموعة د. عدي</div>
-        <h3>هيلتون متروبوليتان</h3>
-        <div class="en">Hilton Metropolitan · Edgware Road</div>
-        <a class="loc" href="https://maps.google.com/?q=Hilton+Metropolitan+Edgware+Road,+London" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
           الموقع على الخريطة
         </a>
@@ -368,11 +359,7 @@ footer .diamond{width:6px;height:6px;background:var(--gold);transform:rotate(45d
       </a>
       <div class="dist">
         <div class="dist-row">
-          <span class="who">من هيلتون لندن متروبول</span>
-          <span class="val">≈ ٢ كم — ٢٥ دقيقة مشياً عبر هايد بارك · ~١٠ دقائق بالسيارة</span>
-        </div>
-        <div class="dist-row">
-          <span class="who">من هيلتون متروبوليتان</span>
+          <span class="who">من الفندق — هيلتون لندن متروبول</span>
           <span class="val">≈ ٢ كم — ٢٥ دقيقة مشياً عبر هايد بارك · ~١٠ دقائق بالسيارة</span>
         </div>
       </div>
